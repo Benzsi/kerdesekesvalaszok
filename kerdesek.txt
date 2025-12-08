@@ -1,0 +1,49 @@
+Kik voltak a római császárok alapítói?;Julius Caesar;Augustus;Nero;Caligula;Augustus
+Mikor volt a honfoglalás?;895;907;1000;756;895
+Ki vezette a mongol hódító hadjáratokat?;Attila;Dzsingisz kán;Kublaj kán;Batu kán;Dzsingisz kán
+Hol zajlott a középkor egyik legjelentősebb pestisjárványa?;Európa;Ázsia;Afrika;Amerika;Európa
+Mi volt az ókori Egyiptom írása?;Latin;Hieroglifa;Szanszkrit;Föníciai;Hieroglifa
+Ki volt Magyarország első királya?;I. István;IV. Béla;Mátyás király;II. András;I. István
+Mikor kezdődött a második világháború?;1937;1939;1941;1929;1939
+Mi volt a hidegháború két nagyhatalma?;USA és Kína;USA és Szovjetunió;Németország és UK;Franciaország és USA;USA és Szovjetunió
+Hol található a Gízai nagy piramis?;Róma;Alexandria;Gíza;Luxor;Gíza
+Ki volt az amerikai függetlenségi nyilatkozat fő megfogalmazója?;Lincoln;Washington;Thomas Jefferson;Adams;Thomas Jefferson
+Mi volt a középkori parasztok fő adója?;Robot;Vám;Bér;Kilenced;Robot
+Ki fedezte fel Amerikát?;Kolumbusz Kristóf;Vasco da Gama;Magellán;Caboto;Kolumbusz Kristóf
+Melyik ország indította az első műholdat?;USA;Szovjetunió;Kína;Japán;Szovjetunió
+Hol zajlott az 1526-os csata?;Mohács;Buda;Debrecen;Eger;Mohács
+Ki volt a Magna Charta kiadója?;I. János;VIII. Henrik;II. Edward;III. Richárd;I. János
+Mikor egyesült Olaszország?;1815;1861;1900;1789;1861
+Ki volt Napóleon?;Francia király;Császár;Helytartó;Tábornok;Császár
+Melyik nép építette a Machu Picchut?;Maja;Inka;Azték;Olmék;Inka
+Ki írta A Függetlenségi Nyilatkozatot?;Franklin;Jefferson;Adams;Hamilton;Jefferson
+Mikor volt a berlini fal leomlása?;1987;1989;1991;1993;1989
+Ki volt a náci Németország vezetője?;Hitler;Mussolini;Stalin;Himmler;Hitler
+Melyik civilizáció használta a cuneiform írást?;Sumer;Egyiptomi;Görög;Római;Sumer
+Mikor volt az első világháború kezdete?;1912;1914;1916;1920;1914
+Ki volt az utolsó magyar király?;IV. Károly;Ferenc József;V. László;II. József;IV. Károly
+Mi volt a reneszánsz bölcsője?;Róma;Firenze;Párizs;Velence;Firenze
+Ki írta a Kommunista kiáltványt?;Lenin;Marx és Engels;Stalin;Trockij;Marx és Engels
+Milyen hajóval érkezett Kolumbusz Amerikába?;Santa Maria;Endeavour;Titanic;Pinta;Santa Maria
+Ki alapította az Oszmán Birodalmat?;Mehmed;Oszmán;Szulejmán;Orhán;Oszmán
+Mikor történt a trianoni békeszerződés?;1918;1920;1923;1931;1920
+Hol találták ki a demokrácia fogalmát?;Róma;Athén;Spárta;Korinthosz;Athén
+Melyik ország volt a gyarmatosítás éllovasa?;Spanyolország;Olaszország;Lengyelország;Németország;Spanyolország
+Ki volt az ókori görögök fő istene?;Zeusz;Poszeidón;Hádész;Hermész;Zeusz
+Mi volt a keresztes hadjáratok célja?;India megszerzése;Jeruzsálem visszafoglalása;Afrika gyarmatosítása;Konstantinápoly elfoglalása;Jeruzsálem visszafoglalása
+Mikor volt az ipari forradalom kezdete?;1600;1750;1850;1700;1750
+Ki találta fel a könyvnyomtatást?;Galilei;Gutenberg;Newton;Kepler;Gutenberg
+Mi volt a középkori várak fő funkciója?;Lakóhely;Védelem;Iskola;Raktár;Védelem
+Melyik ország ellen harcolt 1848-49-ben Magyarország?;Oroszország;Ausztria;Törökország;Franciaország;Ausztria
+Ki volt a római hadiisten?;Mars;Jupiter;Mercurius;Neptunusz;Mars
+Mikor fedezték fel a röntgensugarakat?;1895;1910;1930;1870;1895
+Ki volt az első ember az űrben?;Armstrong;Gagarin;Collins;Glenn;Gagarin
+Mi volt a középkori céhek szerepe?;Kereskedelem szabályozása;Adószedés;Hadsereg vezetése;Termelés felügyelete;Kereskedelem szabályozása
+Melyik évben lett Magyarország EU tag?;2002;2004;2006;2010;2004
+Ki volt a spártaiak legendás királya a thermopülai csatában?;Leonidasz;Periklész;Philipposz;Themisztoklész;Leonidasz
+Mikor volt a reformáció kezdete?;1517;1526;1555;1492;1517
+Ki vezette a honfoglaló magyarokat?;Árpád;Géza;Koppány;Szent László;Árpád
+Mi volt a rómaiak fő nyelve?;Görög;Latin;Egyiptomi;Szanszkrit;Latin
+Ki volt a Vatikán feje a II. világháború alatt?;XII. Pius;VI. Pál;XVI. Benedek;XI. Pius;XII. Pius
+Hol épült a Colosseum?;Róma;Athén;Karthágó;Milánó;Róma
+Mi volt a középkori európai vallás?;Buddhizmus;Kereszténység;Iszlám;Hinduizmus;Kereszténység
